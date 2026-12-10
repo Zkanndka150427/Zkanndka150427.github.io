@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Profile | Mahasiswa TI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INTRO ANIMATION -->
+    <div class="intro">
+        <h1>WELCOME TO MY WORLD</h1>
+        <p>Personal Portfolio | Information Technology</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">My<span>Profile.</span></a>
+
+            <div class="nav-menu">
+                <a href="#about" class="nav-link active">About Me</a>
+                <a href="#question" class="nav-link">Question</a>
+                <a href="#projects" class="nav-link">My Projects</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section id="home" class="home">
+
+        <div class="home-content reveal">
+
+            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+
+            <h1>Explore My <span>Personal</span> Profile</h1>
+
+            <p class="home-description">
+                Mahasiswa Teknologi Informasi yang tertarik
+                dengan dunia teknologi, pemrograman,
+                dan pengembangan website.
+            </p>
+
+            <a href="#about" class="main-button">
+                Explore More
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="scroll-down">
+            <span>SCROLL DOWN</span>
+            <div class="scroll-line"></div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section id="about" class="about section">
+
+        <div class="section-heading reveal">
+            <p>GET TO KNOW ME</p>
+            <h1>About <span>Me</span></h1>
+        </div>
+
+        <div class="about-container reveal">
+
+            <div class="profile-image">
+                <img src="foto-saya.jpg" alt="Foto Profil Saya">
+            </div>
+
+            <div class="profile-info">
+
+                <h2>Halo, Saya <span>Zaki</span></h2>
+
+                <h3>Mahasiswa Teknologi Informasi</h3>
+
+                <p class="description">
+                    Saya adalah mahasiswa Teknologi Informasi
+                    yang memiliki ketertarikan terhadap perkembangan
+                    teknologi, pemrograman, database, dan desain website.
+                    Saya senang mempelajari hal baru dan mengembangkan
+                    kemampuan di bidang teknologi.
+                </p>
+
+                <div class="biodata">
+
+                    <p><strong>Nama</strong><span>Muhamad Zaki Anandika</span></p>
+
+                    <p><strong>Alamat</strong><span>JL.Keahlian Kota Bekasi</span></p>
+
+                    <p><strong>Kontak</strong><span>085219346183</span></p>
+
+                    <p><strong>Email</strong><span>zadzkianandika321@gmail.com</span></p>
+
+                    <p><strong>Hobi</strong><span>Olahraga, Musik</span></p>
+
+                    <p><strong>Pendidikan</strong><span>Universitas Bina Sarana Informatika - Teknologi Informasi</span></p>
+
+                </div>
+
+                <a href="#question" class="main-button">
+                    Contact Me →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUESTION -->
+    <section id="question" class="question section">
+
+        <div class="section-heading reveal">
+            <p>LET'S CONNECT</p>
+            <h1>Have a <span>Question?</span></h1>
+        </div>
+
+        <div class="form-container reveal">
+
+            <p>
+                Silakan isi formulir di bawah ini
+                untuk mengirimkan pertanyaan kepada saya.
+            </p>
+
+            <form action="#" method="POST">
+
+                <label for="nama">Nama Lengkap</label>
+
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama kamu"
+                    required
+                >
+
+                <label for="email">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Masukkan email kamu"
+                    required
+                >
+
+                <label for="pertanyaan">Pertanyaan</label>
+
+                <textarea
+                    id="pertanyaan"
+                    name="pertanyaan"
+                    rows="5"
+                    placeholder="Tuliskan pertanyaan kamu..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="submit-button">
+                    Kirim Pertanyaan →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+
+        <div class="section-heading reveal">
+            <p>MY WORK</p>
+            <h1>My <span>Projects</span></h1>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card reveal">
+                <div class="project-number">01</div>
+                <h2>Website Development</h2>
+                <p>
+                    Membuat website menggunakan HTML,
+                    CSS, dan JavaScript.
+                </p>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-number">02</div>
+                <h2>Database MySQL</h2>
+                <p>
+                    Membuat dan mengelola database
+                    menggunakan MySQL.
+                </p>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-number">03</div>
+                <h2>Programming</h2>
+                <p>
+                    Mempelajari algoritma dan
+                    pemrograman untuk menyelesaikan masalah.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>MyProfile.</h2>
+
+        <p>
+            © 2026 Personal Profile |
+            Mahasiswa Teknologi Informasi
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT EFFECT -->
+    <script>
+
+        // ANIMASI SAAT WEBSITE DIBUKA
+        window.addEventListener("load", function() {
+
+            document.body.classList.add("loaded");
+
+            setTimeout(function() {
+                document.querySelector(".intro").classList.add("hide");
+            }, 1800);
+
+        });
+
+
+        // ANIMASI SAAT SCROLL
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                }
+
+            });
+
+        }, {
+            threshold: 0.15
+        });
+
+        document.querySelectorAll(".reveal").forEach(element => {
+            observer.observe(element);
+        });
+
+
+        // EFEK TOMBOL NAVIGASI SAAT DIKLIK
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        navLinks.forEach(link => {
+
+            link.addEventListener("click", function() {
+
+                navLinks.forEach(item => {
+                    item.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+            });
+
+        });
+
+
+        // EFEK KLIK TOMBOL
+        document.querySelectorAll(".main-button, .submit-button").forEach(button => {
+
+            button.addEventListener("click", function() {
+
+                this.classList.add("clicked");
+
+                setTimeout(() => {
+                    this.classList.remove("clicked");
+                }, 300);
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
